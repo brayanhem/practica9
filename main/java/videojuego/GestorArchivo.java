@@ -9,7 +9,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
-//Se encarga SOLO de leer y escribir líneas de texto en un archivo
+//Se encarga solo de leer y escribir líneas de texto en un archivo
 //No sabe nada del juego: eso lo decide la clase Juego
 public class GestorArchivo {
 
@@ -20,7 +20,7 @@ public class GestorArchivo {
     }
 
     //Escribe cada elemento de la lista como una línea del archivo
-    //Si el archivo ya existe, lo sobrescribe. Devuelve true si todo salió bien
+    //Si el archivo ya existe, lo sobrescribe. Devuelve true si todo esta bien
     public boolean escribirConfiguracion(String nombreArchivo, List<String> configuracion) {
         boolean exito = false;
         BufferedWriter writer = null;

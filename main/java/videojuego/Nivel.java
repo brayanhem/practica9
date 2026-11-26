@@ -9,14 +9,12 @@ public class Nivel {
 
     private ArrayList<Obstaculo> obstaculos;
     private ArrayList<ElementoDinamico> elementosDinamicos;
-    private ArrayList<CheckPoint>checkPoints;
-    private Inventario inventario;
+    private ArrayList<CheckPoint> checkPoints;
 
-    public Nivel(String nombre, int numero, String dificultad, Inventario inventario) {
+    public Nivel(String nombre, int numero, String dificultad) {
         this.nombre = nombre;
         this.numero = numero;
         this.dificultad = dificultad;
-        this.inventario = inventario;
         this.obstaculos = new ArrayList<>();
         this.checkPoints = new ArrayList<>();
         this.elementosDinamicos = new ArrayList<>();
@@ -46,10 +44,6 @@ public class Nivel {
         return checkPoints;
     }
 
-    public Inventario getInventario() {
-        return inventario;
-    }
-
     public void agregarObstaculo(Obstaculo obstaculo) {
         obstaculos.add(obstaculo);
     }
@@ -62,7 +56,7 @@ public class Nivel {
         elementosDinamicos.add(elemento);
     }
 
-    //Movimiento de Elementos
+    // Movimiento de Elementos
     public void moverElementosDinamicos(String direccion, int distancia) {
         for (ElementoDinamico elemento : elementosDinamicos) {
             elemento.mover(direccion, distancia);
@@ -86,6 +80,5 @@ public class Nivel {
         System.out.println("Obstaculos activos: " + obstaculosActivos + " de " + obstaculos.size());
         System.out.println("CheckPoints activados: " + checkPointsActivados + " de " + checkPoints.size());
         System.out.println("Elementos dinamicos: " + elementosDinamicos.size());
-        inventario.listarItems();
     }
 }
